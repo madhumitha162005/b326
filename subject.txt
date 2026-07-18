@@ -1,0 +1,5 @@
+excel
+sql
+powerbi
+tableau
+python
